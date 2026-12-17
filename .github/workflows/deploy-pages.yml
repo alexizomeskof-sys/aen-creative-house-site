@@ -29,6 +29,8 @@ jobs:
           cp index.html manifest.json sw.js script.js icon.svg icon-512.png favicon.ico _site/
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
+        with:
+          enablement: true
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
