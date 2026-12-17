@@ -2,9 +2,9 @@
 
 Static, responsive client website for AEN Creative House. It includes the project gallery, package catalogue, team profiles, direct-call links, WhatsApp booking links, and offline app-shell caching.
 
-## Publish
+## Deployment
 
-The site is hosted from the `main` branch root using GitHub Pages. No build step or server-side code is required.
+Pushing to `main` automatically builds the static site files and deploys them to GitHub Pages. No package install, build tool, or server-side code is required.
 
 ## Contact and booking
 
